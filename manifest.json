@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "WorldTime Now - TechnoML",
+  "description": "Shows India's current time plus popular countries with flags, local time and GMT offsets.",
+  "version": "1.0.0",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "WorldTime Now"
+  },
+  "permissions": ["storage"],
+  "icons": {
+    "16": "logo.png",
+    "48": "logo.png",
+    "128": "logo.png"
+  }
+}
